@@ -3,9 +3,9 @@
 # from odoo import models, fields, api
 
 
-# class sge_tareas(models.Model):
-#     _name = 'sge_tareas.sge_tareas'
-#     _description = 'sge_tareas.sge_tareas'
+# class agb_tareas(models.Model):
+#     _name = 'agb_tareas.agb_tareas'
+#     _description = 'agb_tareas.agb_tareas'
 
 #     name = fields.Char()
 #     value = fields.Integer()
