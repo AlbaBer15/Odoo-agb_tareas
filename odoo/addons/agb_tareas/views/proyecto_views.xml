@@ -1,20 +1,43 @@
-<?xml version="1.0" encoding="utf-8"?>
 <odoo>
     <data>
-    <record id="view_agb_proyecto_form" model="ir.ui.view">
-        <field name="name">agb_tareas.proyecto.form</field>
-        <field name="model">agb_tareas.proyecto</field>
-        <field name="arch" type="xml">
-        <form>
-            <sheet>
-                <group>
-                    <field name="nombre" />
-                    <field name="descripcion" />
-                </group>
-                
-            </sheet>
-        </form>
-        </field>
-    </record>
+  
+        <record id="agb_tareas_proyecto_tree" model="ir.ui.view">
+            <field name="name">agb_tareas.proyecto_tree</field>
+            <field name="model">agb_tareas.proyecto</field>
+            <field name="arch" type="xml">
+                <tree string="Proyectos">
+                    <field name="nombre"/>
+                    <field name="descripcion"/>
+                </tree>
+            </field>
+        </record>
+  
+        <record id="agb_tareas_proyecto_form" model="ir.ui.view">
+            <field name="name">agb_tareas.proyecto_form</field>
+            <field name="model">agb_tareas.proyecto</field>
+            <field name="arch" type="xml">
+                <form string="Proyecto">
+                    <sheet>
+                        <group>
+                            <field name="nombre"/>
+                            <field name="descripcion"/>
+                        </group>
+                        <group string="Tareas del proyecto">
+                            <field name="tarea_ids">
+                                <tree editable="top">
+                                    <field name="nombre"/>
+                                    <field name="fecha_fin"/>
+                                    <field name="estado"/>
+                                    <field name="prioridad"/>
+                                    <field name="miembro_id"/>
+                                </tree>
+                            </field>
+                        </group>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+  
     </data>
-</odoo>
+  </odoo>
+  

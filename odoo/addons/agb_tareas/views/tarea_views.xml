@@ -1,0 +1,41 @@
+<odoo>
+    <data>
+  
+        <record id="agb_tareas_tarea_tree" model="ir.ui.view">
+            <field name="name">agb_tareas.tarea_tree</field>
+            <field name="model">agb_tareas.tarea</field>
+            <field name="arch" type="xml">
+                <tree string="Tareas">
+                    <field name="nombre"/>
+                    <field name="fecha_fin"/>
+                    <field name="estado"/>
+                    <field name="prioridad"/>
+                    <field name="proyecto_id"/>
+                    <field name="miembro_id"/>
+                </tree>
+            </field>
+        </record>
+  
+        <record id="agb_tareas_tarea_form" model="ir.ui.view">
+            <field name="name">agb_tareas.tarea_form</field>
+            <field name="model">agb_tareas.tarea</field>
+            <field name="arch" type="xml">
+                <form string="Tarea">
+                    <sheet>
+                        <group>
+                            <field name="nombre"/>
+                            <field name="fecha_fin"/>
+                            <field name="estado"/>
+                            <field name="prioridad"/>
+                            <field name="proyecto_id"/>
+                            <field name="miembro_id"/>
+                            <field name="descripcion"/>
+                        </group>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+  
+    </data>
+  </odoo>
+  

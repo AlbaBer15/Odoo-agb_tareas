@@ -1,33 +1,50 @@
-<?xml version="1.0" encoding="utf-8"?>
 <odoo>
-  <record id="view_agb_miembro_form" model="ir.ui.view">
-    <field name="name">agb_tareas.miembro.form</field>
-    <field name="model">agb_tareas.miembro</field>
-    <field name="arch" type="xml">
-      <form>
-        <sheet>
-          <group>
-            <field name="nombre"/>
-            <field name="correo"/>
-            <field name="puesto"/>
-            <field name="descripcion"/>
-            <field name="icono" widget="image"/>
-          </group>
-          <notebook>
-            <page string="Tareas asignadas">
-              <field name="tarea_ids">
-                <tree editable="top">
+  <data>
+
+      <record id="agb_tareas_miembro_tree" model="ir.ui.view">
+          <field name="name">agb_tareas.miembro_tree</field>
+          <field name="model">agb_tareas.miembro</field>
+          <field name="arch" type="xml">
+              <tree string="Miembros">
                   <field name="nombre"/>
-                  <field name="fecha_fin"/>
-                  <field name="estado"/>
-                  <field name="prioridad"/>
-                  <field name="proyecto_id"/>
-                </tree>
-              </field>
-            </page>
-          </notebook>
-        </sheet>
-      </form>
-    </field>
-  </record>
+                  <field name="correo"/>
+                  <field name="puesto"/>
+              </tree>
+          </field>
+      </record>
+
+      <record id="agb_tareas_miembro_form" model="ir.ui.view">
+          <field name="name">agb_tareas.miembro_form</field>
+          <field name="model">agb_tareas.miembro</field>
+          <field name="arch" type="xml">
+              <form string="Miembro">
+                  <sheet>
+                      <group>
+                          <group>
+                              <field name="nombre"/>
+                              <field name="correo"/>
+                              <field name="puesto"/>
+                              <field name="descripcion"/>
+                          </group>
+                          <group>
+                              <field name="icono" widget="image" class="oe_avatar"/>
+                          </group>
+                      </group>
+                      <group string="Tareas asignadas">
+                          <field name="tarea_ids">
+                              <tree editable="top">
+                                  <field name="nombre"/>
+                                  <field name="fecha_fin"/>
+                                  <field name="estado"/>
+                                  <field name="prioridad"/>
+                                  <field name="proyecto_id"/>
+                              </tree>
+                          </field>
+                      </group>
+                  </sheet>
+              </form>
+          </field>
+      </record>
+
+  </data>
 </odoo>
