@@ -1,0 +1,33 @@
+<odoo>
+    <data>
+
+        <menuitem id="menu_agb_root" name="Gestión de Tareas"/>
+
+        <menuitem id="menu_agb_miembros" name="Miembros" parent="menu_agb_root" sequence="10"/>
+        <menuitem id="menu_agb_proyectos" name="Proyectos" parent="menu_agb_root" sequence="20"/>
+        <menuitem id="menu_agb_tareas" name="Tareas" parent="menu_agb_root" sequence="30"/>
+
+        <record id="action_agb_miembros" model="ir.actions.act_window">
+            <field name="name">Miembros</field>
+            <field name="res_model">agb_tareas.miembro</field>
+            <field name="view_mode">tree,form</field>
+        </record>
+
+        <record id="action_agb_proyectos" model="ir.actions.act_window">
+            <field name="name">Proyectos</field>
+            <field name="res_model">agb_tareas.proyecto</field>
+            <field name="view_mode">tree,form</field>
+        </record>
+
+        <record id="action_agb_tareas" model="ir.actions.act_window">
+            <field name="name">Tareas</field>
+            <field name="res_model">agb_tareas.tarea</field>
+            <field name="view_mode">tree,form</field>
+        </record>
+
+        <menuitem id="menu_agb_miembros_action" parent="menu_agb_miembros" action="action_agb_miembros"/>
+        <menuitem id="menu_agb_proyectos_action" parent="menu_agb_proyectos" action="action_agb_proyectos"/>
+        <menuitem id="menu_agb_tareas_action" parent="menu_agb_tareas" action="action_agb_tareas"/>
+
+    </data>
+</odoo>
