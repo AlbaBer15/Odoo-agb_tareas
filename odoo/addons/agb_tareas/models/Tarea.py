@@ -22,7 +22,7 @@ class Tarea(models.Model):
           ('1', 'Media'),
           ('2', 'Alta'),
           ('3', 'Urgente')
-     ], string='Prioridad', default='0', widget='priority')
+     ], string='Prioridad', default='0')
 
      
 

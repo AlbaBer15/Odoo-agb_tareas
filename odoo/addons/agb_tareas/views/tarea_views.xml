@@ -9,7 +9,7 @@
                     <field name="nombre"/>
                     <field name="fecha_fin"/>
                     <field name="estado"/>
-                    <field name="prioridad"/>
+                    <field name="prioridad" widget="priority"/>
                     <field name="proyecto_id"/>
                     <field name="miembro_id"/>
                 </tree>
@@ -26,7 +26,7 @@
                             <field name="nombre"/>
                             <field name="fecha_fin"/>
                             <field name="estado"/>
-                            <field name="prioridad"/>
+                            <field name="prioridad" widget="priority"/>
                             <field name="proyecto_id"/>
                             <field name="miembro_id"/>
                             <field name="descripcion"/>
