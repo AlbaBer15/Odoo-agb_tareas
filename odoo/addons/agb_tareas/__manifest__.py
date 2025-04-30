@@ -22,7 +22,7 @@ Este módulo tiene la capacidad de gestionar diferentes labores de organización
     # always loaded
     'data': [
         'security/ir.model.access.csv',
-        'views/menu.xml'
+        'views/menu.xml',
         'views/miembro_views.xml',
         'views/proyecto_views.xml',
         'views/tarea_views.xml',
