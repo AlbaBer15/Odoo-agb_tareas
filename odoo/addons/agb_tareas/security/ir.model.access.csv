@@ -2,3 +2,4 @@ id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
 access_agb_tareas_miembro,access_agb_tareas_miembro,model_agb_tareas_miembro,base.group_user,1,1,1,1
 access_agb_tareas_proyecto,access_agb_tareas_proyecto,model_agb_tareas_proyecto,base.group_user,1,1,1,1
 access_agb_tareas_tarea,access_agb_tareas_tarea,model_agb_tareas_tarea,base.group_user,1,1,1,1
+access_agb_tareas_etiqueta,access_agb_tareas_etiqueta,model_agb_tareas_etiqueta,base.group_user,1,1,1,1

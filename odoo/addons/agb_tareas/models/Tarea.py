@@ -28,4 +28,5 @@ class Tarea(models.Model):
 
      proyecto_id = fields.Many2one('agb_tareas.proyecto', string='Proyecto', required=True)
      miembro_id = fields.Many2one('agb_tareas.miembro', string='Asignacion')
+     etiqueta_ids = fields.Many2many('agb_tareas.etiqueta', string='Etiquetas')
 

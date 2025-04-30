@@ -6,6 +6,7 @@
         <menuitem id="menu_agb_miembros" name="Miembros" parent="menu_agb_root" sequence="10"/>
         <menuitem id="menu_agb_proyectos" name="Proyectos" parent="menu_agb_root" sequence="20"/>
         <menuitem id="menu_agb_tareas" name="Tareas" parent="menu_agb_root" sequence="30"/>
+        <menuitem id='menu_agb_etiquetas' name="Etiquetas" parent="menu_agb_root" sequence="40"/> 
 
         <record id="action_agb_miembros" model="ir.actions.act_window">
             <field name="name">Miembros</field>
@@ -25,9 +26,15 @@
             <field name="view_mode">kanban,tree,form</field>
         </record>
 
+        <record id="action_agb_etiquetas" model="ir.actions.act_window">
+            <field name="name">Etiquetas</field>
+            <field name="res_model">agb_tareas.etiqueta</field>
+            <field name="view_mode">tree,form</field>
+        </record>
+
         <menuitem id="menu_agb_miembros_action" parent="menu_agb_miembros" action="action_agb_miembros"/>
         <menuitem id="menu_agb_proyectos_action" parent="menu_agb_proyectos" action="action_agb_proyectos"/>
         <menuitem id="menu_agb_tareas_action" parent="menu_agb_tareas" action="action_agb_tareas"/>
-
+        <menuitem id="menu_agb_etiquetas_action" parent="menu_agb_etiquetas" action="action_agb_etiquetas"/>
     </data>
 </odoo>
