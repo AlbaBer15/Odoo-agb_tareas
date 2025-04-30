@@ -1,6 +1,6 @@
 <odoo>
     <data>
-  
+
         <record id="agb_tareas_tarea_tree" model="ir.ui.view">
             <field name="name">agb_tareas.tarea_tree</field>
             <field name="model">agb_tareas.tarea</field>
@@ -15,7 +15,7 @@
                 </tree>
             </field>
         </record>
-  
+
         <record id="agb_tareas_tarea_form" model="ir.ui.view">
             <field name="name">agb_tareas.tarea_form</field>
             <field name="model">agb_tareas.tarea</field>
@@ -35,7 +35,44 @@
                 </form>
             </field>
         </record>
-  
+
+        <record id="agb_tareas_tarea_kanban" model="ir.ui.view">
+            <field name="name">agb_tareas.tarea.kanban</field>
+            <field name="model">agb_tareas.tarea</field>
+            <field name="arch" type="xml">
+                <kanban default_group_by="estado" quick_create="false">
+                    <field name="id"/>
+                    <field name="nombre"/>
+                    <field name="fecha_fin"/>
+                    <field name="prioridad"/>
+                    <field name="estado"/>
+                    <field name="proyecto_id"/>
+                    <field name="miembro_id"/>
+
+                    <templates>
+                        <t t-name="kanban-box">
+                            <div class="oe_kanban_vignette oe_kanban_global_click">
+                                <div class="o_kanban_image">
+                                    <img t-if="record.miembro_id.raw_value"
+                                         t-att-src="kanban_image('agb_tareas.miembro', 'icono', record.miembro_id.raw_value)"
+                                         class="oe_kanban_avatar" alt="Miembro"/>
+                                </div>
+
+                                <div class="oe_kanban_details">
+                                    <ul>
+                                        <li><strong>Tarea:</strong> <field name="nombre"/></li>
+                                        <li><strong>Proyecto:</strong> <field name="proyecto_id"/></li>
+                                        <li><strong>Miembro:</strong> <field name="miembro_id"/></li>
+                                        <li><strong>Fecha fin:</strong> <field name="fecha_fin"/></li>
+                                        <li><strong>Prioridad:</strong> <field name="prioridad" widget="priority"/></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </t>
+                    </templates>
+                </kanban>
+            </field>
+        </record>
+
     </data>
-  </odoo>
-  
+</odoo>

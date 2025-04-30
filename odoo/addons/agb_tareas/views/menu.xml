@@ -22,7 +22,7 @@
         <record id="action_agb_tareas" model="ir.actions.act_window">
             <field name="name">Tareas</field>
             <field name="res_model">agb_tareas.tarea</field>
-            <field name="view_mode">tree,form</field>
+            <field name="view_mode">kanban,tree,form</field>
         </record>
 
         <menuitem id="menu_agb_miembros_action" parent="menu_agb_miembros" action="action_agb_miembros"/>
