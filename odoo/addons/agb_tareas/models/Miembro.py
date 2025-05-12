@@ -14,4 +14,3 @@ class Miembro(models.Model):
      icono = fields.Binary(string="Imagen")
 
      tarea_ids = fields.One2many('agb_tareas.tarea', 'miembro_id', string='Tarea asignada')
-

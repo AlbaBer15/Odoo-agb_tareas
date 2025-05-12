@@ -6,4 +6,4 @@ class etique(models.Model):
 
     nombre = fields.Char(string='Nombre de la etiqueta', required=True, help="Introduce el nombre de la etiqueta")
 
-    tarea_ids = fields.Many2many('agb_tareas.tarea', 'agb_tareas_etiqueta_rel', 'etiqueta_id', 'tarea_id', string='Tareas asociadas')
+    tarea_ids = fields.Many2many('agb_tareas.tarea', string='Tareas asociadas')
