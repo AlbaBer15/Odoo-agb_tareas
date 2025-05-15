@@ -6,9 +6,10 @@ from odoo import models, fields, api
 class Tarea(models.Model):
      _name = 'agb_tareas.tarea'
      _description = 'Tareas'
+     _inherit = ['mail.thread', 'mail.activity.mixin']
 
-     nombre = fields.Char(string='Nombre de la tarea', required=True, help="Introduce el nombre de la tarea")
-     fecha_fin = fields.Date(string='Fecha finalización ', required=True)
+     nombre = fields.Char(string='Nombre de la tarea', required=True, tracking=True, help="Introduce el nombre de la tarea")
+     fecha_fin = fields.Date(string='Fecha finalización ', tracking=True, required=True)
      descripcion = fields.Text(string='Descripción', help="Introduce la descripción")
      estado = fields.Selection([
           ('backlog', 'Backlog'),
@@ -16,13 +17,13 @@ class Tarea(models.Model):
           ('inprogress', 'In progress'),
           ('testing', 'Testing'),
           ('done', 'Done')
-     ], string="Estado de tarea", default='backlog')
+     ], string="Estado de tarea", tracking=True, default='backlog')
      prioridad = fields.Selection([
           ('0', 'Baja'),
           ('1', 'Media'),
           ('2', 'Alta'),
           ('3', 'Urgente')
-     ], string='Prioridad', default='0')
+     ], string='Prioridad', tracking=True, default='0')
 
      
 

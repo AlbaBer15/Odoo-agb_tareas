@@ -17,7 +17,7 @@ Este módulo tiene la capacidad de gestionar diferentes labores de organización
     'version': '17.0.0.1',
 
     # any module necessary for this one to work correctly
-    'depends': ['base'],
+    'depends': ['base', 'mail', 'web'],
 
     # always loaded
     'data': [
