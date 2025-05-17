@@ -38,5 +38,6 @@ Este módulo tiene la capacidad de gestionar diferentes labores de organización
     'installable': True,
     'application': True,
     'auto_install': False,
+    'images': ['static/description/icon.png'],
 }
 

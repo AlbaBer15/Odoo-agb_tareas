@@ -6,7 +6,7 @@
         <menuitem id="menu_agb_miembros" name="Miembros" parent="menu_agb_root" sequence="10"/>
         <menuitem id="menu_agb_proyectos" name="Proyectos" parent="menu_agb_root" sequence="20"/>
         <menuitem id="menu_agb_tareas" name="Tareas" parent="menu_agb_root" sequence="30"/>
-        <menuitem id='menu_agb_etiquetas' name="Etiquetas" parent="menu_agb_root" sequence="40"/> 
+        <menuitem id="menu_agb_etiquetas" name="Etiquetas" parent="menu_agb_root" sequence="40"/>
 
         <record id="action_agb_miembros" model="ir.actions.act_window">
             <field name="name">Miembros</field>
@@ -20,10 +20,48 @@
             <field name="view_mode">tree,form</field>
         </record>
 
-        <record id="action_agb_tareas" model="ir.actions.act_window">
-            <field name="name">Tareas</field>
+        <record id="search_agb_tareas" model="ir.ui.view">
+            <field name="name">agb_tareas.tarea.search</field>
+            <field name="model">agb_tareas.tarea</field>
+            <field name="arch" type="xml">
+                <search string="Buscar Tareas">
+                    <field name="nombre"/>
+                    <field name="miembro_id"/>
+                    <field name="proyecto_id"/>
+                    <field name="prioridad"/>
+                </search>
+            </field>
+        </record>
+
+        <record id="action_tareas_natalia" model="ir.actions.act_window">
+            <field name="name">Tareas de Natalia</field>
             <field name="res_model">agb_tareas.tarea</field>
             <field name="view_mode">kanban,tree,form</field>
+            <field name="search_view_id" ref="search_agb_tareas"/>
+            <field name="domain">[('miembro_id', '=', 1)]</field>
+        </record>
+
+        <record id="action_tareas_daniel" model="ir.actions.act_window">
+            <field name="name">Tareas de Daniel</field>
+            <field name="res_model">agb_tareas.tarea</field>
+            <field name="view_mode">kanban,tree,form</field>
+            <field name="search_view_id" ref="search_agb_tareas"/>
+            <field name="domain">[('miembro_id', '=', 2)]</field>
+        </record>
+
+        <record id="action_tareas_maria" model="ir.actions.act_window">
+            <field name="name">Tareas de María</field>
+            <field name="res_model">agb_tareas.tarea</field>
+            <field name="view_mode">kanban,tree,form</field>
+            <field name="search_view_id" ref="search_agb_tareas"/>
+            <field name="domain">[('miembro_id', '=', 3)]</field>
+        </record>
+
+        <record id="action_tareas_todas" model="ir.actions.act_window">
+            <field name="name">Todas las Tareas</field>
+            <field name="res_model">agb_tareas.tarea</field>
+            <field name="view_mode">kanban,tree,form</field>
+            <field name="search_view_id" ref="search_agb_tareas"/>
         </record>
 
         <record id="action_agb_etiquetas" model="ir.actions.act_window">
@@ -34,7 +72,10 @@
 
         <menuitem id="menu_agb_miembros_action" parent="menu_agb_miembros" action="action_agb_miembros"/>
         <menuitem id="menu_agb_proyectos_action" parent="menu_agb_proyectos" action="action_agb_proyectos"/>
-        <menuitem id="menu_agb_tareas_action" parent="menu_agb_tareas" action="action_agb_tareas"/>
+        <menuitem id="menu_tareas_todas" name="Todas las Tareas" parent="menu_agb_tareas" action="action_tareas_todas"/>
+        <menuitem id="menu_tareas_natalia" name="Tareas Natalia" parent="menu_agb_tareas" action="action_tareas_natalia"/>
+        <menuitem id="menu_tareas_daniel" name="Tareas Daniel" parent="menu_agb_tareas" action="action_tareas_daniel"/>
+        <menuitem id="menu_tareas_maria" name="Tareas María" parent="menu_agb_tareas" action="action_tareas_maria"/>
         <menuitem id="menu_agb_etiquetas_action" parent="menu_agb_etiquetas" action="action_agb_etiquetas"/>
     </data>
 </odoo>
