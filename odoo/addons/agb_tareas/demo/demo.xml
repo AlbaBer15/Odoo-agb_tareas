@@ -26,6 +26,15 @@
           <field name="descripcion">Diseño y desarrollo de un sistema de gestión empresarial</field>
       </record>
 
+    <record id="etiqueta1_demo" model="agb_tareas.etiqueta">
+          <field name="nombre">Diseño</field>
+        </record>
+    <record id="etiqueta2_demo" model="agb_tareas.etiqueta">
+          <field name="nombre">Desarrollo</field></record>
+
+    <record id="etiqueta3_demo" model="agb_tareas.etiqueta">
+          <field name="nombre">Pruebas</field></record>
+
       <record id="tarea1_demo" model="agb_tareas.tarea">
           <field name="nombre">Búsqueda de requisitos</field>
           <field name="fecha_fin">2025-05-15</field>
@@ -33,7 +42,8 @@
           <field name="prioridad">2</field>
           <field name="proyecto_id" ref="proyecto1_demo"/>
           <field name="miembro_id" ref="miembro1_demo"/>
-          <field name="descripcion">Reunión con el cliente para buscar necesidades y elaborar plan de acción.</field>
+        <field name="descripcion">Reunión con el cliente para buscar necesidades y elaborar plan de acción.</field>
+        <field name="etiqueta_ids" eval="[(6, 0, [ref('etiqueta2_demo')])]"/>
       </record>
 
       <record id="tarea2_demo" model="agb_tareas.tarea">
@@ -44,6 +54,7 @@
           <field name="proyecto_id" ref="proyecto1_demo"/>
           <field name="miembro_id" ref="miembro3_demo"/>
           <field name="descripcion">Crear vistas personalizadas en Odoo para mejorar la experiencia del usuario.</field>
+          <field name="etiqueta_ids" eval="[(6, 0, [ref('etiqueta1_demo')])]"/>
       </record>
 
       <record id="tarea3_demo" model="agb_tareas.tarea">
@@ -54,6 +65,7 @@
           <field name="proyecto_id" ref="proyecto1_demo"/>
           <field name="miembro_id" ref="miembro2_demo"/>
           <field name="descripcion">Programar funcionalidades específicas para las necesidades con foco personalizado</field>
+          <field name="etiqueta_ids" eval="[(6, 0, [ref('etiqueta2_demo')])]"/>
       </record>
 
       <record id="tarea4_demo" model="agb_tareas.tarea">
@@ -74,6 +86,7 @@
           <field name="proyecto_id" ref="proyecto1_demo"/>
           <field name="miembro_id" ref="miembro1_demo"/>
           <field name="descripcion">Exponer y entregar la versión definitiva de la solicitud con su respectivo manual.</field>
+          <field name="etiqueta_ids" eval="[(6, 0, [ref('etiqueta1_demo'), ref('etiqueta3_demo')])]"/>
       </record>
 
   </data>
