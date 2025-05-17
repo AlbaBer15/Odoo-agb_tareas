@@ -22,6 +22,9 @@
                             <field name="nombre"/>
                             <field name="descripcion"/>
                         </group>
+                        <group>
+                            <field name="icono" widget="image" class="oe_picture"/>
+                        </group>
                         <group string="Tareas del proyecto">
                             <field name="tarea_ids">
                                 <tree editable="top">
