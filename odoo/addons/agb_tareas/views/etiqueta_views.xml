@@ -11,7 +11,7 @@
             </field>
         </record>
   
-        <record id="agb_tareas_miembro_form" model="ir.ui.view">
+        <record id="agb_tareas_etiqueta_form" model="ir.ui.view">
             <field name="name">agb_tareas.etiqueta_form</field>
             <field name="model">agb_tareas.etiqueta</field>
             <field name="arch" type="xml">

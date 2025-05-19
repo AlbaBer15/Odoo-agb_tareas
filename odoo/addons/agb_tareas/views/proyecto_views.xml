@@ -6,6 +6,7 @@
             <field name="model">agb_tareas.proyecto</field>
             <field name="arch" type="xml">
                 <tree string="Proyectos">
+                   <field name="icono" widget="image" class="oe_picture"/>
                     <field name="nombre"/>
                     <field name="descripcion"/>
                 </tree>
