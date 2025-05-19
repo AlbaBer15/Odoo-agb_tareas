@@ -12,7 +12,7 @@
                     <field name="prioridad" widget="priority"/>
                     <field name="proyecto_id"/>
                     <field name="miembro_id"/>
-                    <field name="etiqueta_ids" widget="many2many_tags"/>
+                    <field name="etiqueta_ids" widget="many2many_tags" options="{'color_field': 'color'}"/>
                 </tree>
             </field>
         </record>
@@ -31,7 +31,7 @@
                             <field name="proyecto_id"/>
                             <field name="miembro_id"/>
                             <field name="descripcion"/>
-                            <field name="etiqueta_ids" widget="many2many_tags"/>
+                            <field name="etiqueta_ids" widget="many2many_tags" options="{'color_field': 'color'}"/>
                         </group>
                     </sheet>
                     <div class="oe_chatter">
@@ -73,7 +73,7 @@
                                         <li><strong>Miembro:</strong> <field name="miembro_id"/></li>
                                         <li><strong>Fecha fin:</strong> <field name="fecha_fin"/></li>
                                         <li><strong>Prioridad:</strong> <field name="prioridad" widget="priority"/></li>
-                                        <li><strong>Etiquetas:</strong> <field name="etiqueta_ids" widget="many2many_tags"/></li>
+                                        <li><strong>Etiquetas:</strong> <field name="etiqueta_ids" widget="many2many_tags" options="{'color_field': 'color'}"/></li>
                                     </ul>
                                 </div>
                             </div>

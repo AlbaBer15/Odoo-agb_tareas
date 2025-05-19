@@ -7,6 +7,7 @@ class Tarea(models.Model):
      _name = 'agb_tareas.tarea'
      _description = 'Tareas'
      _inherit = ['mail.thread', 'mail.activity.mixin']
+     _rec_name = 'nombre'
 
      nombre = fields.Char(string='Nombre de la tarea', required=True, tracking=True, help="Introduce el nombre de la tarea")
      fecha_fin = fields.Date(string='Fecha finalización ', tracking=True, required=True)

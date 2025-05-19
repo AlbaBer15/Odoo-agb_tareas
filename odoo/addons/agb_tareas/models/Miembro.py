@@ -6,6 +6,7 @@ from odoo import models, fields, api
 class Miembro(models.Model):
      _name = 'agb_tareas.miembro'
      _description = 'Miembros'
+     _rec_name = 'nombre'
 
      nombre = fields.Char(string='Nombre del miembro', required=True, help="Introduce el nombre del miembro")
      correo = fields.Char(string='Correo electrónico')
