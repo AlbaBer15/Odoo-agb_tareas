@@ -9,6 +9,10 @@
                   <field name="nombre"/>
                   <field name="correo"/>
                   <field name="puesto"/>
+                  <field name ="descripcion"/>
+                  <field name="fecha_alta"/>
+                  <field name="anios_experiencia"/>
+                  <field name ="icono" widget="image" class="oe_avatar" options="{'size': [64, 64]}"/>
               </tree>
           </field>
       </record>
@@ -21,10 +25,12 @@
                   <sheet>
                       <group>
                           <group>
-                              <field name="nombre"/>
-                              <field name="correo"/>
-                              <field name="puesto"/>
-                              <field name="descripcion"/>
+                            <field name="nombre"/>
+                            <field name="correo"/>
+                            <field name="puesto"/>
+                            <field name="descripcion"/>
+                            <field name="fecha_alta"/>
+                            <field name="anios_experiencia"/>
                           </group>
                           <group>
                               <field name="icono" widget="image" class="oe_avatar"/>
@@ -35,6 +41,7 @@
                               <tree editable="top">
                                   <field name="nombre"/>
                                   <field name="fecha_fin"/>
+                                  <field name="dias_restantes"/>
                                   <field name="estado"/>
                                   <field name="prioridad"/>
                                   <field name="proyecto_id"/>

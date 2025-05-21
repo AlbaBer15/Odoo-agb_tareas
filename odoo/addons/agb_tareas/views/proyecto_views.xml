@@ -9,6 +9,7 @@
                    <field name="icono" widget="image" class="oe_picture"/>
                     <field name="nombre"/>
                     <field name="descripcion"/>
+                    <field name="numero_tareas"/>
                 </tree>
             </field>
         </record>
@@ -22,6 +23,7 @@
                         <group>
                             <field name="nombre"/>
                             <field name="descripcion"/>
+                            <field name="numero_tareas"/>
                         </group>
                         <group>
                             <field name="icono" widget="image" class="oe_picture"/>

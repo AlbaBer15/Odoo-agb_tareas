@@ -7,6 +7,7 @@
             <field name="arch" type="xml">
                 <tree string="Etiquetas">
                     <field name="nombre"/>
+                    <field name="numero_tareas"/>
                 </tree>
             </field>
         </record>
@@ -19,12 +20,14 @@
                     <sheet>
                             <group>
                                 <field name="nombre"/>
+                                <field name="numero_tareas" readonly="1"/>
                             </group>
                             <group string="Tareas con etiqueta">
                                 <field name="tarea_ids">
                                     <tree editable="bottom">
                                         <field name="nombre"/>
                                         <field name="fecha_fin"/>
+                                        <field name="dias_restantes"/>
                                         <field name="estado"/>
                                         <field name="prioridad"/>
                                         <field name="proyecto_id"/>

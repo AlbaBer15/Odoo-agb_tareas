@@ -8,6 +8,7 @@
                 <tree string="Tareas">
                     <field name="nombre"/>
                     <field name="fecha_fin"/>
+                    <field name="dias_restantes"/>
                     <field name="estado"/>
                     <field name="prioridad" widget="priority"/>
                     <field name="proyecto_id"/>
@@ -26,6 +27,7 @@
                         <group>
                             <field name="nombre"/>
                             <field name="fecha_fin"/>
+                            <field name="dias_restantes"/>
                             <field name="estado"/>
                             <field name="prioridad" widget="priority"/>
                             <field name="proyecto_id"/>
@@ -52,6 +54,7 @@
                     <field name="id"/>
                     <field name="nombre"/>
                     <field name="fecha_fin"/>
+                    <field name="dias_restantes"/> 
                     <field name="prioridad"/>
                     <field name="estado"/>
                     <field name="proyecto_id"/>
@@ -72,6 +75,7 @@
                                         <li><strong>Proyecto:</strong> <field name="proyecto_id"/></li>
                                         <li><strong>Miembro:</strong> <field name="miembro_id"/></li>
                                         <li><strong>Fecha fin:</strong> <field name="fecha_fin"/></li>
+                                        <li><strong>Días restantes:</strong> <field name="dias_restantes"/></li>
                                         <li><strong>Prioridad:</strong> <field name="prioridad" widget="priority"/></li>
                                         <li><strong>Etiquetas:</strong> <field name="etiqueta_ids" widget="many2many_tags" options="{'color_field': 'color'}"/></li>
                                     </ul>
