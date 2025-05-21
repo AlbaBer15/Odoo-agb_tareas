@@ -1,30 +1,45 @@
 <odoo>
   <data noupdate="1">
-      <record id="miembro1_demo" model="agb_tareas.miembro">
-          <field name="nombre">Natalia Pérez</field>
-          <field name="correo">natalia.perez@agb.com</field>
-          <field name="puesto">Líder proyecto</field>
-          <field name="descripcion">Responsable de coordinar y supervisar proyectos</field>
-      </record>
+    <record id="miembro1_demo" model="agb_tareas.miembro">
+        <field name="nombre">Natalia Pérez</field>
+        <field name="correo">natalia.perez@agb.com</field>
+        <field name="puesto">Líder proyecto</field>
+        <field name="descripcion">Responsable de coordinar y supervisar proyectos</field>
+        <field name="icono" type="base64" file="agb_tareas/static/img/natalia.png"/>
+        <field name="fecha_alta">2020-05-01</field>
+    </record>
 
-      <record id="miembro2_demo" model="agb_tareas.miembro">
-          <field name="nombre">Daniel Gonzalez</field>
-          <field name="correo">daniel.gonzalez@agb.com</field>
-          <field name="puesto">Desarrollador</field>
-          <field name="descripcion">Encargado del desarrollo interno del proyecto</field>
-      </record>
+    <record id="miembro2_demo" model="agb_tareas.miembro">
+        <field name="nombre">Daniel Gonzalez</field>
+        <field name="correo">daniel.gonzalez@agb.com</field>
+        <field name="puesto">Desarrollador</field>
+        <field name="descripcion">Encargado del desarrollo interno del proyecto</field>
+        <field name="icono" type="base64" file="agb_tareas/static/img/daniel.png"/>
+        <field name="fecha_alta">2021-03-15</field>
 
-      <record id="miembro3_demo" model="agb_tareas.miembro">
-          <field name="nombre">María Martínez</field>
-          <field name="correo">maria.martinez@agb.com</field>
-          <field name="puesto">Diseñadora</field>
-          <field name="descripcion">Especialista en el diseño de la interfaz de usuario</field>
-      </record>
+    </record>
 
-      <record id="proyecto1_demo" model="agb_tareas.proyecto">
-          <field name="nombre">Aplicación a Odoo 17 para cliente 123</field>
-          <field name="descripcion">Diseño y desarrollo de un sistema de gestión empresarial</field>
-      </record>
+    <record id="miembro3_demo" model="agb_tareas.miembro">
+        <field name="nombre">María Martínez</field>
+        <field name="correo">maria.martinez@agb.com</field>
+        <field name="puesto">Diseñadora</field>
+        <field name="descripcion">Especialista en el diseño de la interfaz de usuario</field>
+        <field name="icono" type="base64" file="agb_tareas/static/img/maria.png"/>
+        <field name="fecha_alta">2022-11-10</field>
+
+    </record>
+
+    <record id="proyecto1_demo" model="agb_tareas.proyecto">
+        <field name="nombre">Aplicación a Odoo 17 para cliente 123</field>
+        <field name="descripcion">Diseño y desarrollo de un sistema de gestión empresarial</field>
+        <field name="icono" type="base64" file="agb_tareas/static/img/icon_proyecto1.png"/>
+    </record>
+
+    <record id="proyecto2_demo" model="agb_tareas.proyecto">
+        <field name="nombre">Módulo para cliente 456</field>
+        <field name="descripcion">Actualizar información global</field>
+        <field name="icono" type="base64" file="agb_tareas/static/img/icon_proyecto2.png"/>
+    </record>
 
     <record id="etiqueta1_demo" model="agb_tareas.etiqueta">
           <field name="nombre">Diseño</field>
@@ -37,64 +52,84 @@
           
 
     <record id="etiqueta3_demo" model="agb_tareas.etiqueta">
-          <field name="nombre">Pruebas</field>
-            <field name="color">7</field>
+        <field name="nombre">Pruebas</field>
+        <field name="color">7</field>
         
         </record>
 
-      <record id="tarea1_demo" model="agb_tareas.tarea">
-          <field name="nombre">Búsqueda de requisitos</field>
-          <field name="fecha_fin">2025-05-15</field>
-          <field name="estado">backlog</field>
-          <field name="prioridad">2</field>
-          <field name="proyecto_id" ref="proyecto1_demo"/>
-          <field name="miembro_id" ref="miembro1_demo"/>
+    <record id="tarea1_demo" model="agb_tareas.tarea">
+        <field name="nombre">Búsqueda de requisitos</field>
+        <field name="fecha_fin">2025-07-15</field>
+        <field name="estado">backlog</field>
+        <field name="prioridad">2</field>
+        <field name="proyecto_id" ref="proyecto1_demo"/>
+        <field name="miembro_id" ref="miembro1_demo"/>
         <field name="descripcion">Reunión con el cliente para buscar necesidades y elaborar plan de acción.</field>
         <field name="etiqueta_ids" eval="[(6, 0, [ref('etiqueta2_demo')])]"/>
-      </record>
+    </record>
 
-      <record id="tarea2_demo" model="agb_tareas.tarea">
-          <field name="nombre">Diseñar nuevas vistas</field>
-          <field name="fecha_fin">2025-05-20</field>
-          <field name="estado">todo</field>
-          <field name="prioridad">2</field>
-          <field name="proyecto_id" ref="proyecto1_demo"/>
-          <field name="miembro_id" ref="miembro3_demo"/>
-          <field name="descripcion">Crear vistas personalizadas en Odoo para mejorar la experiencia del usuario.</field>
-          <field name="etiqueta_ids" eval="[(6, 0, [ref('etiqueta1_demo')])]"/>
-      </record>
+    <record id="tarea2_demo" model="agb_tareas.tarea">
+        <field name="nombre">Diseñar nuevas vistas</field>
+        <field name="fecha_fin">2025-10-20</field>
+        <field name="estado">todo</field>
+        <field name="prioridad">2</field>
+        <field name="proyecto_id" ref="proyecto1_demo"/>
+        <field name="miembro_id" ref="miembro3_demo"/>
+        <field name="descripcion">Crear vistas personalizadas en Odoo para mejorar la experiencia del usuario.</field>
+        <field name="etiqueta_ids" eval="[(6, 0, [ref('etiqueta1_demo')])]"/>
+    </record>
 
-      <record id="tarea3_demo" model="agb_tareas.tarea">
-          <field name="nombre">Desarrollar lógica de negocio</field>
-          <field name="fecha_fin">2025-05-25</field>
-          <field name="estado">inprogress</field>
-          <field name="prioridad">3</field>
-          <field name="proyecto_id" ref="proyecto1_demo"/>
-          <field name="miembro_id" ref="miembro2_demo"/>
-          <field name="descripcion">Programar funcionalidades específicas para las necesidades con foco personalizado</field>
-          <field name="etiqueta_ids" eval="[(6, 0, [ref('etiqueta2_demo')])]"/>
-      </record>
+    <record id="tarea3_demo" model="agb_tareas.tarea">
+        <field name="nombre">Desarrollar lógica de negocio</field>
+        <field name="fecha_fin">2025-11-25</field>
+        <field name="estado">inprogress</field>
+        <field name="prioridad">3</field>
+        <field name="proyecto_id" ref="proyecto1_demo"/>
+        <field name="miembro_id" ref="miembro2_demo"/>
+        <field name="descripcion">Programar funcionalidades específicas para las necesidades con foco personalizado</field>
+        <field name="etiqueta_ids" eval="[(6, 0, [ref('etiqueta2_demo')])]"/>
+    </record>
 
-      <record id="tarea4_demo" model="agb_tareas.tarea">
-          <field name="nombre">Pruebas</field>
-          <field name="fecha_fin">2025-05-30</field>
-          <field name="estado">testing</field>
-          <field name="prioridad">1</field>
-          <field name="proyecto_id" ref="proyecto1_demo"/>
-          <field name="miembro_id" ref="miembro1_demo"/>
-          <field name="descripcion">Validar y revisar las implementaciones</field>
-      </record>
+    <record id="tarea4_demo" model="agb_tareas.tarea">
+        <field name="nombre">Pruebas</field>
+        <field name="fecha_fin">2025-12-30</field>
+        <field name="estado">testing</field>
+        <field name="prioridad">1</field>
+        <field name="proyecto_id" ref="proyecto1_demo"/>
+        <field name="miembro_id" ref="miembro1_demo"/>
+        <field name="descripcion">Validar y revisar las implementaciones</field>
+    </record>
 
-      <record id="tarea5_demo" model="agb_tareas.tarea">
-          <field name="nombre">Entrega final y documentación</field>
-          <field name="fecha_fin">2025-06-05</field>
-          <field name="estado">done</field>
-          <field name="prioridad">0</field>
-          <field name="proyecto_id" ref="proyecto1_demo"/>
-          <field name="miembro_id" ref="miembro1_demo"/>
-          <field name="descripcion">Exponer y entregar la versión definitiva de la solicitud con su respectivo manual.</field>
-          <field name="etiqueta_ids" eval="[(6, 0, [ref('etiqueta1_demo'), ref('etiqueta3_demo')])]"/>
-      </record>
+    <record id="tarea5_demo" model="agb_tareas.tarea">
+        <field name="nombre">Entrega final y documentación</field>
+        <field name="fecha_fin">2026-02-05</field>
+        <field name="estado">done</field>
+        <field name="prioridad">0</field>
+        <field name="proyecto_id" ref="proyecto1_demo"/>
+        <field name="miembro_id" ref="miembro1_demo"/>
+        <field name="descripcion">Exponer y entregar la versión definitiva de la solicitud con su respectivo manual.</field>
+        <field name="etiqueta_ids" eval="[(6, 0, [ref('etiqueta1_demo'), ref('etiqueta3_demo')])]"/>
+    </record>
+
+    <record id="tarea6_demo" model="agb_tareas.tarea">
+        <field name="nombre">Revisar requisitos de información</field>
+        <field name="fecha_fin">2025-06-10</field>
+        <field name="estado">backlog</field>
+        <field name="prioridad">1</field>
+        <field name="proyecto_id" ref="proyecto2_demo"/>
+        <field name="miembro_id" ref="miembro2_demo"/>
+        <field name="descripcion">Definir necesidades y ultimas optimizaciones.</field>
+    </record>
+    
+    <record id="tarea7_demo" model="agb_tareas.tarea">
+        <field name="nombre">Actualizar información global</field>
+        <field name="fecha_fin">2025-08-20</field>
+        <field name="estado">todo</field>
+        <field name="prioridad">2</field>
+        <field name="proyecto_id" ref="proyecto2_demo"/>
+        <field name="miembro_id" ref="miembro3_demo"/>
+        <field name="descripcion">Actualizar la información de los módulos de Odoo 17.</field>
+    </record>
 
   </data>
 </odoo>
