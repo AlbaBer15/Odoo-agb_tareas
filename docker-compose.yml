@@ -1,3 +1,8 @@
+# docker-compose.yml
+# Entorno Docker para ejecutar Odoo con el módulo agb_tareas
+# Adaptado del entorno del profesor Javier Nitram (SGE-odoo-it-yourself)
+# Autor: Alba G. Bernal - 2º DAM (2025)
+
 version: '3.8'
 services:
   db:
