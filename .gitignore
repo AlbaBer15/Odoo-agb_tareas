@@ -1,0 +1,23 @@
+# Python / Odoo
+__pycache__/
+*.py[cod]
+*.pyo
+*.mo
+*.pot
+*.log
+.odoo/
+
+# IDEs / herramientas
+.vscode/
+.idea/
+*.code-workspace
+
+# Archivos comprimidos o backups
+*.zip
+*.tgz
+*.tar.gz
+*.sql
+
+# Carpetas temporales o del sistema
+.DS_Store
+Thumbs.db
